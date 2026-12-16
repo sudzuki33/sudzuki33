@@ -1,4 +1,4 @@
-# Hi, I'm Ivan 👋
+# Hi, I'm Van 👋
 
 ### Software Development | Game Modding | Reverse Engineering | Game Porting
 
@@ -23,7 +23,9 @@ I enjoy taking things apart, understanding how they work, and exploring how they
 
 ## Programming Languages
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=cpp,rust,python](https://skillicons.dev/icons?i=cpp,rust,python)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,rust,python" alt="C++, Rust, Python" />
+</p>
 
 | Language | Current Focus                                      |
 | :------- | :------------------------------------------------- |
@@ -67,7 +69,9 @@ I enjoy taking things apart, understanding how they work, and exploring how they
 
 ## Tools & Technologies
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,cmake,visualstudio,vscode,linux,blender,unreal](https://skillicons.dev/icons?i=git,github,cmake,visualstudio,vscode,linux,blender,unreal)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,cmake,visualstudio,vscode,linux,blender,unreal" alt="Tools and Technologies" />
+</p>
 
 **Development**
 
